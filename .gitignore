@@ -1,0 +1,29 @@
+# uv
+.venv/
+uv.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Training data (large files)
+training_data.jsonl
+training_data - Copy.jsonl
+
+# Model output dirs
+qwen3-cid-audit/
+gguf_export/
+
+# Audit result outputs
+audit_results_*.csv
+audit_results_*.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

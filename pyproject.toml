@@ -1,0 +1,19 @@
+[project]
+name = "ollama-api"
+version = "0.1.0"
+description = "Entity resolution auditor using Ollama local LLMs with fine-tuning support for Qwen3"
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.33.1",
+]
+
+[project.optional-dependencies]
+fine-tune = [
+    "accelerate>=1.13.0",
+    "datasets>=4.8.4",
+    "peft>=0.18.1",
+    "torch>=2.11.0",
+    "transformers>=5.4.0",
+    "trl>=1.0.0",
+    "unsloth>=2025.7.2",
+]

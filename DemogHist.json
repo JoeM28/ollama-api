@@ -1,0 +1,165 @@
+[
+  {
+    "recordId": "history-4",
+    "timestamp": "2024-01-15T09:23:11Z",
+    "eventType": "ACCOUNT_CREATED",
+    "account": {
+      "accountId": "ACC-78421",
+      "statusCode": "ACTIVE"
+    },
+    "demographics": {
+      "firstName": "Michael",
+      "lastName": "Carter",
+      "address": {
+        "street": "142 Maple Avenue",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78701"
+      },
+      "email": "michael.carter@email.com",
+      "phone": "512-334-9021",
+      "nationalId": "XXX-XX-4821",
+      "dateOfBirth": "1985-07-22"
+    },
+    "customerId": "CUST-100291",
+    "changeDetail": {
+      "changedFields": [],
+      "clusteringTriggered": false,
+      "clusteringOutcome": null,
+      "previousCustomerId": null,
+      "triggeringRecordId": null
+    }
+  },
+  {
+    "recordId": "history-3",
+    "timestamp": "2024-05-18T10:05:33Z",
+    "eventType": "DEMOGRAPHIC_UPDATE",
+    "account": {
+      "accountId": "ACC-78421",
+      "statusCode": "ACTIVE"
+    },
+    "demographics": {
+      "firstName": "Michael",
+      "lastName": "Ramirez",
+      "address": {
+        "street": "142 Maple Avenue",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78701"
+      },
+      "email": "michael.carter@email.com",
+      "phone": "512-334-9021",
+      "nationalId": "XXX-XX-4821",
+      "dateOfBirth": "1985-07-22"
+    },
+    "customerId": "CUST-100291",
+    "changeDetail": {
+      "changedFields": [
+        "lastName"
+      ],
+      "clusteringTriggered": true,
+      "clusteringOutcome": "PENDING",
+      "previousCustomerId": null,
+      "triggeringRecordId": null
+    }
+  },
+  {
+    "recordId": "history-2",
+    "timestamp": "2024-05-18T10:12:07Z",
+    "eventType": "CUSTOMER_ID_REASSIGNMENT",
+    "account": {
+      "accountId": "ACC-78421",
+      "statusCode": "ACTIVE"
+    },
+    "demographics": {
+      "firstName": "Michael",
+      "lastName": "Ramirez",
+      "address": {
+        "street": "142 Maple Avenue",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78701"
+      },
+      "email": "michael.carter@email.com",
+      "phone": "512-334-9021",
+      "nationalId": "XXX-XX-4821",
+      "dateOfBirth": "1985-07-22"
+    },
+    "customerId": "CUST-209847",
+    "changeDetail": {
+      "changedFields": [
+        "customerId"
+      ],
+      "clusteringTriggered": false,
+      "clusteringOutcome": "REASSIGNED",
+      "previousCustomerId": "CUST-100291",
+      "triggeringRecordId": "history-3"
+    }
+  },
+  {
+    "recordId": "history-1",
+    "timestamp": "2024-08-30T16:44:22Z",
+    "eventType": "DEMOGRAPHIC_UPDATE",
+    "account": {
+      "accountId": "ACC-78421",
+      "statusCode": "ACTIVE"
+    },
+    "demographics": {
+      "firstName": "Michael",
+      "lastName": "Ramirez",
+      "address": {
+        "street": "142 Maple Avenue",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78701"
+      },
+      "email": "m.ramirez@gmail.com",
+      "phone": "512-334-9021",
+      "nationalId": "XXX-XX-4821",
+      "dateOfBirth": "1985-07-22"
+    },
+    "customerId": "CUST-209847",
+    "changeDetail": {
+      "changedFields": [
+        "email"
+      ],
+      "clusteringTriggered": true,
+      "clusteringOutcome": "NO_CHANGE",
+      "previousCustomerId": null,
+      "triggeringRecordId": null
+    }
+  },
+  {
+    "recordId": "current",
+    "timestamp": "2024-11-12T08:59:55Z",
+    "eventType": "DEMOGRAPHIC_UPDATE",
+    "account": {
+      "accountId": "ACC-78421",
+      "statusCode": "ACTIVE"
+    },
+    "demographics": {
+      "firstName": "Michael",
+      "lastName": "Ramirez",
+      "address": {
+        "street": "9301 Westlake Drive",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78746"
+      },
+      "email": "m.ramirez@gmail.com",
+      "phone": "512-334-9021",
+      "nationalId": "XXX-XX-4821",
+      "dateOfBirth": "1985-07-22"
+    },
+    "customerId": "CUST-209847",
+    "changeDetail": {
+      "changedFields": [
+        "address"
+      ],
+      "clusteringTriggered": true,
+      "clusteringOutcome": "NO_CHANGE",
+      "previousCustomerId": null,
+      "triggeringRecordId": null
+    }
+  }
+]

@@ -1,0 +1,246 @@
+[
+  {
+    "accountId": "ACC-78421",
+    "history": [
+      {
+        "recordId": "history-4",
+        "timestamp": "2024-01-15T09:23:11Z",
+        "eventType": "ACCOUNT_CREATED",
+        "account": { "accountId": "ACC-78421", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Michael", "lastName": "Carter",
+          "address": { "street": "142 Maple Avenue", "city": "Austin", "state": "TX", "zip": "78701" },
+          "email": "michael.carter@email.com", "phone": "512-334-9021",
+          "nationalId": "XXX-XX-4821", "dateOfBirth": "1985-07-22"
+        },
+        "customerId": "CUST-100291",
+        "changeDetail": { "changedFields": [], "clusteringTriggered": false, "clusteringOutcome": null, "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "history-3",
+        "timestamp": "2024-05-18T10:05:33Z",
+        "eventType": "DEMOGRAPHIC_UPDATE",
+        "account": { "accountId": "ACC-78421", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Michael", "lastName": "Ramirez",
+          "address": { "street": "142 Maple Avenue", "city": "Austin", "state": "TX", "zip": "78701" },
+          "email": "michael.carter@email.com", "phone": "512-334-9021",
+          "nationalId": "XXX-XX-4821", "dateOfBirth": "1985-07-22"
+        },
+        "customerId": "CUST-100291",
+        "changeDetail": { "changedFields": ["lastName"], "clusteringTriggered": true, "clusteringOutcome": "PENDING", "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "history-2",
+        "timestamp": "2024-05-18T10:12:07Z",
+        "eventType": "CUSTOMER_ID_REASSIGNMENT",
+        "account": { "accountId": "ACC-78421", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Michael", "lastName": "Ramirez",
+          "address": { "street": "142 Maple Avenue", "city": "Austin", "state": "TX", "zip": "78701" },
+          "email": "michael.carter@email.com", "phone": "512-334-9021",
+          "nationalId": "XXX-XX-4821", "dateOfBirth": "1985-07-22"
+        },
+        "customerId": "CUST-209847",
+        "changeDetail": { "changedFields": ["customerId"], "clusteringTriggered": false, "clusteringOutcome": "REASSIGNED", "previousCustomerId": "CUST-100291", "triggeringRecordId": "history-3" }
+      },
+      {
+        "recordId": "history-1",
+        "timestamp": "2024-08-30T16:44:22Z",
+        "eventType": "DEMOGRAPHIC_UPDATE",
+        "account": { "accountId": "ACC-78421", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Michael", "lastName": "Ramirez",
+          "address": { "street": "142 Maple Avenue", "city": "Austin", "state": "TX", "zip": "78701" },
+          "email": "m.ramirez@gmail.com", "phone": "512-334-9021",
+          "nationalId": "XXX-XX-4821", "dateOfBirth": "1985-07-22"
+        },
+        "customerId": "CUST-209847",
+        "changeDetail": { "changedFields": ["email"], "clusteringTriggered": true, "clusteringOutcome": "NO_CHANGE", "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "current",
+        "timestamp": "2024-11-12T08:59:55Z",
+        "eventType": "DEMOGRAPHIC_UPDATE",
+        "account": { "accountId": "ACC-78421", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Michael", "lastName": "Ramirez",
+          "address": { "street": "9301 Westlake Drive", "city": "Austin", "state": "TX", "zip": "78746" },
+          "email": "m.ramirez@gmail.com", "phone": "512-334-9021",
+          "nationalId": "XXX-XX-4821", "dateOfBirth": "1985-07-22"
+        },
+        "customerId": "CUST-209847",
+        "changeDetail": { "changedFields": ["address"], "clusteringTriggered": true, "clusteringOutcome": "NO_CHANGE", "previousCustomerId": null, "triggeringRecordId": null }
+      }
+    ]
+  },
+  {
+    "accountId": "ACC-33109",
+    "history": [
+      {
+        "recordId": "history-3",
+        "timestamp": "2023-11-02T08:00:00Z",
+        "eventType": "ACCOUNT_CREATED",
+        "account": { "accountId": "ACC-33109", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Sarah", "lastName": "Thompson",
+          "address": { "street": "88 Birchwood Lane", "city": "Denver", "state": "CO", "zip": "80203" },
+          "email": "sthompson@work.com", "phone": "720-881-4400",
+          "nationalId": "XXX-XX-7710", "dateOfBirth": "1992-03-14"
+        },
+        "customerId": "CUST-554321",
+        "changeDetail": { "changedFields": [], "clusteringTriggered": false, "clusteringOutcome": null, "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "history-2",
+        "timestamp": "2024-02-10T14:22:00Z",
+        "eventType": "DEMOGRAPHIC_UPDATE",
+        "account": { "accountId": "ACC-33109", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Sarah", "lastName": "Thompson",
+          "address": { "street": "88 Birchwood Lane", "city": "Denver", "state": "CO", "zip": "80203" },
+          "email": "sarah.t@personal.com", "phone": "720-881-4400",
+          "nationalId": "XXX-XX-7710", "dateOfBirth": "1992-03-14"
+        },
+        "customerId": "CUST-554321",
+        "changeDetail": { "changedFields": ["email"], "clusteringTriggered": true, "clusteringOutcome": "PENDING", "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "current",
+        "timestamp": "2024-02-10T14:35:00Z",
+        "eventType": "CUSTOMER_ID_REASSIGNMENT",
+        "account": { "accountId": "ACC-33109", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Sarah", "lastName": "Thompson",
+          "address": { "street": "88 Birchwood Lane", "city": "Denver", "state": "CO", "zip": "80203" },
+          "email": "sarah.t@personal.com", "phone": "720-881-4400",
+          "nationalId": "XXX-XX-7710", "dateOfBirth": "1992-03-14"
+        },
+        "customerId": "CUST-998102",
+        "changeDetail": { "changedFields": ["customerId"], "clusteringTriggered": false, "clusteringOutcome": "REASSIGNED", "previousCustomerId": "CUST-554321", "triggeringRecordId": "history-2" }
+      }
+    ]
+  },
+  {
+    "accountId": "ACC-91042",
+    "history": [
+      {
+        "recordId": "history-4",
+        "timestamp": "2023-06-20T11:00:00Z",
+        "eventType": "ACCOUNT_CREATED",
+        "account": { "accountId": "ACC-91042", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "James", "lastName": "Wu",
+          "address": { "street": "500 Harbor Blvd", "city": "Seattle", "state": "WA", "zip": "98101" },
+          "email": "james.wu@corp.com", "phone": "206-555-7788",
+          "nationalId": "XXX-XX-3302", "dateOfBirth": "1978-11-05"
+        },
+        "customerId": "CUST-771100",
+        "changeDetail": { "changedFields": [], "clusteringTriggered": false, "clusteringOutcome": null, "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "history-3",
+        "timestamp": "2024-01-08T09:15:00Z",
+        "eventType": "DEMOGRAPHIC_UPDATE",
+        "account": { "accountId": "ACC-91042", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "James", "lastName": "Wu",
+          "address": { "street": "500 Harbor Blvd", "city": "Seattle", "state": "WA", "zip": "98101" },
+          "email": "james.wu@corp.com", "phone": "206-555-7788",
+          "nationalId": "XXX-XX-9981", "dateOfBirth": "1978-11-05"
+        },
+        "customerId": "CUST-771100",
+        "changeDetail": { "changedFields": ["nationalId"], "clusteringTriggered": true, "clusteringOutcome": "PENDING", "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "history-2",
+        "timestamp": "2024-01-08T09:22:00Z",
+        "eventType": "CUSTOMER_ID_REASSIGNMENT",
+        "account": { "accountId": "ACC-91042", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "James", "lastName": "Wu",
+          "address": { "street": "500 Harbor Blvd", "city": "Seattle", "state": "WA", "zip": "98101" },
+          "email": "james.wu@corp.com", "phone": "206-555-7788",
+          "nationalId": "XXX-XX-9981", "dateOfBirth": "1978-11-05"
+        },
+        "customerId": "CUST-882200",
+        "changeDetail": { "changedFields": ["customerId"], "clusteringTriggered": false, "clusteringOutcome": "REASSIGNED", "previousCustomerId": "CUST-771100", "triggeringRecordId": "history-3" }
+      },
+      {
+        "recordId": "history-1",
+        "timestamp": "2024-07-19T13:00:00Z",
+        "eventType": "DEMOGRAPHIC_UPDATE",
+        "account": { "accountId": "ACC-91042", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "James", "lastName": "Wu",
+          "address": { "street": "820 Pine Street", "city": "Seattle", "state": "WA", "zip": "98109" },
+          "email": "james.wu@corp.com", "phone": "206-555-7788",
+          "nationalId": "XXX-XX-9981", "dateOfBirth": "1978-11-05"
+        },
+        "customerId": "CUST-882200",
+        "changeDetail": { "changedFields": ["address"], "clusteringTriggered": true, "clusteringOutcome": "NO_CHANGE", "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "current",
+        "timestamp": "2024-10-01T10:00:00Z",
+        "eventType": "DEMOGRAPHIC_UPDATE",
+        "account": { "accountId": "ACC-91042", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "James", "lastName": "Wu",
+          "address": { "street": "820 Pine Street", "city": "Seattle", "state": "WA", "zip": "98109" },
+          "email": "j.wu.personal@gmail.com", "phone": "206-555-7788",
+          "nationalId": "XXX-XX-9981", "dateOfBirth": "1978-11-05"
+        },
+        "customerId": "CUST-882200",
+        "changeDetail": { "changedFields": ["email"], "clusteringTriggered": true, "clusteringOutcome": "NO_CHANGE", "previousCustomerId": null, "triggeringRecordId": null }
+      }
+    ]
+  },
+  {
+    "accountId": "ACC-44801",
+    "history": [
+      {
+        "recordId": "history-2",
+        "timestamp": "2024-03-05T07:30:00Z",
+        "eventType": "ACCOUNT_CREATED",
+        "account": { "accountId": "ACC-44801", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Linda", "lastName": "Patel",
+          "address": { "street": "33 Sunset Blvd", "city": "Phoenix", "state": "AZ", "zip": "85001" },
+          "email": "linda.patel@mail.com", "phone": "480-220-3311",
+          "nationalId": "XXX-XX-6612", "dateOfBirth": "1990-08-30"
+        },
+        "customerId": "CUST-330044",
+        "changeDetail": { "changedFields": [], "clusteringTriggered": false, "clusteringOutcome": null, "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "history-1",
+        "timestamp": "2024-06-18T15:10:00Z",
+        "eventType": "DEMOGRAPHIC_UPDATE",
+        "account": { "accountId": "ACC-44801", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Linda", "lastName": "Patel",
+          "address": { "street": "33 Sunset Blvd", "city": "Phoenix", "state": "AZ", "zip": "85001" },
+          "email": "linda.patel@mail.com", "phone": "480-999-0022",
+          "nationalId": "XXX-XX-6612", "dateOfBirth": "1990-08-30"
+        },
+        "customerId": "CUST-330044",
+        "changeDetail": { "changedFields": ["phone"], "clusteringTriggered": true, "clusteringOutcome": "PENDING", "previousCustomerId": null, "triggeringRecordId": null }
+      },
+      {
+        "recordId": "current",
+        "timestamp": "2024-06-18T15:18:00Z",
+        "eventType": "CUSTOMER_ID_REASSIGNMENT",
+        "account": { "accountId": "ACC-44801", "statusCode": "ACTIVE" },
+        "demographics": {
+          "firstName": "Linda", "lastName": "Patel",
+          "address": { "street": "33 Sunset Blvd", "city": "Phoenix", "state": "AZ", "zip": "85001" },
+          "email": "linda.patel@mail.com", "phone": "480-999-0022",
+          "nationalId": "XXX-XX-6612", "dateOfBirth": "1990-08-30"
+        },
+        "customerId": "CUST-441199",
+        "changeDetail": { "changedFields": ["customerId"], "clusteringTriggered": false, "clusteringOutcome": "REASSIGNED", "previousCustomerId": "CUST-330044", "triggeringRecordId": "history-1" }
+      }
+    ]
+  }
+]
